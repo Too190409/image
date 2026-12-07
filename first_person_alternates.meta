@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FirstPersonAlternateData>
+    <alternates>
+<!-- Female -->
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_027_u</assetName>
+            <alternate value="1" />
+        </Item>	
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_028_u</assetName>
+            <alternate value="1" />
+        </Item>	
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_055_u</assetName>
+            <alternate value="1" />
+        </Item>
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_074_u</assetName>
+            <alternate value="1" />
+        </Item>
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_081_u</assetName>
+            <alternate value="1" />
+        </Item>			
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_082_u</assetName>
+            <alternate value="1" />
+        </Item>		
+<!-- Male -->
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_027_u</assetName>
+            <alternate value="1" />
+        </Item>	
+		<Item>
+            <assetName>MP_F_Freemode_01/jbib_028_u</assetName>
+            <alternate value="1" />
+        </Item>	
+		<Item>
+            <assetName>MP_M_Freemode_01/jbib_055_u</assetName>
+            <alternate value="1" />
+        </Item>
+		<Item>
+            <assetName>MP_M_Freemode_01/jbib_074_u</assetName>
+            <alternate value="1" />
+        </Item>
+		<Item>
+            <assetName>MP_M_Freemode_01/jbib_081_u</assetName>
+            <alternate value="1" />
+        </Item>
+		<Item>
+            <assetName>MP_M_Freemode_01/jbib_082_u</assetName>
+            <alternate value="1" />
+        </Item>			
+    </alternates>
+</FirstPersonAlternateData>
